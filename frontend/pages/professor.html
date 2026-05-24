@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+  <meta charset="UTF-8">
+  <title>Professor Dashboard</title>
+  <link rel="stylesheet" href="../css/dashboard.css">
+</head>
+
+<body>
+
+<div class="container">
+
+  <!-- SIDEBAR -->
+  <aside class="sidebar">
+    <h2>👨‍🏫 Professor</h2>
+
+    <ul>
+      <li onclick="showSection('notas')">📝 Lançar Notas</li>
+      <li onclick="showSection('avisos')">📢 Avisos</li>
+      <li onclick="logout()">🚪 Sair</li>
+    </ul>
+  </aside>
+
+  <!-- MAIN -->
+  <main class="main">
+
+    <header class="topbar">
+      <h3>Painel do Professor</h3>
+    </header>
+
+    <!-- LANÇAR NOTAS -->
+    <section id="notas">
+
+      <h2>📝 Lançar Nota</h2>
+
+      <select id="alunoSelect">
+        <option>Carregando alunos...</option>
+      </select>
+
+      <select id="disciplinaSelect">
+        <option>Carregando disciplinas...</option>
+      </select>
+
+      <input type="number" id="notaInput" placeholder="Digite a nota">
+
+      <button onclick="lancarNota()">Salvar Nota</button>
+
+      <p id="msgNota"></p>
+
+    </section>
+
+    <!-- AVISOS -->
+    <section id="avisos" style="display:none;">
+
+      <h2>📢 Enviar Aviso ao Encarregado</h2>
+
+      <select id="encarregadoSelect">
+        <option>Carregando encarregados...</option>
+      </select>
+
+      <textarea id="mensagemInput" placeholder="Escreva o aviso"></textarea>
+
+      <button onclick="enviarAvisos()">Enviar Aviso</button>
+
+      <p id="msgAviso"></p>
+
+    </section>
+
+  </main>
+</div>
+
+<script src="../js/professor.js"></script>
+
+</body>
+</html>

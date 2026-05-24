@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+  <meta charset="UTF-8">
+  <title>Admin Dashboard</title>
+  <link rel="stylesheet" href="../css/dashboard.css">
+</head>
+
+<body>
+
+<div class="container">
+
+  <!-- SIDEBAR -->
+  <aside class="sidebar">
+    <h2>📚 Escola</h2>
+
+    <ul>
+      <li onclick="showSection('dashboard')">🏠 Dashboard</li>
+      <li onclick="showSection('alunos')">🎓 Alunos</li>
+    </ul>
+  </aside>
+
+  <!-- MAIN -->
+  <main class="main">
+
+    <header class="topbar">
+      <h3>Admin Dashboard</h3>
+      <button onclick="logout()">Sair</button>
+    </header>
+
+    <!-- DASHBOARD -->
+    <section id="dashboard">
+
+      <div class="cards">
+        <div class="card">
+          <p>📚 Alunos: <span id="totalAlunos">0</span></p>
+        </div>
+
+        <div class="card">
+          <p>👨‍🏫 Professores: <span id="totalProfessores">0</span></p>
+        </div>
+      </div>
+
+    </section>
+
+    <!-- ALUNOS -->
+    <section id="alunos" style="display:none;">
+
+      <div class="header-section">
+        <h3>Lista de Alunos</h3>
+        <button onclick="openModal()">➕ Novo</button>
+      </div>
+
+      <table>
+        <thead>
+          <tr>
+            <th>Username</th>
+            <th>Ações</th>
+          </tr>
+        </thead>
+
+        <tbody id="alunosTable"></tbody>
+      </table>
+
+    </section>
+
+  </main>
+</div>
+
+<!-- MODAL -->
+<div id="modal" class="modal">
+  <div class="modal-content">
+
+    <h3>Criar Aluno</h3>
+
+    <input id="newUsername" placeholder="Username">
+
+    <button onclick="createAluno()">Salvar</button>
+    <button onclick="closeModal()">Cancelar</button>
+
+  </div>
+</div>
+
+<script src="../js/admin.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+  <meta charset="UTF-8">
+  <title>Dashboard Encarregado</title>
+  <link rel="stylesheet" href="../css/dashboard.css">
+</head>
+<body>
+
+<div class="container">
+
+  <!-- SIDEBAR -->
+  <aside class="sidebar">
+    <h2>👨‍👩‍👧 Encarregado</h2>
+    <ul>
+      <li onclick="showSection('notas')">📝 Notas do Estudante</li>
+      <li onclick="showSection('avisos')">📢 Avisos</li>
+      <li onclick="showSection('propinas')">💰 Propinas</li>
+      <li onclick="logout()">🚪 Sair</li>
+    </ul>
+  </aside>
+
+  <!-- MAIN -->
+  <main class="main">
+    <header class="topbar">
+      <h3>Painel do Encarregado</h3>
+    </header>
+
+    <!-- NOTAS -->
+    <section id="notas">
+      <h2>📝 Notas do(s) Estudante(s)</h2>
+      <table id="notasTable">
+        <thead>
+          <tr>
+            <th>Aluno</th>
+            <th>Disciplina</th>
+            <th>Nota</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr><td colspan="3">Carregando notas...</td></tr>
+        </tbody>
+      </table>
+    </section>
+
+    <!-- AVISOS -->
+    <section id="avisos" style="display:none;">
+      <h2>📢 Avisos Recebidos</h2>
+      <table id="avisosTable">
+        <thead>
+          <tr>
+            <th>Professor</th>
+            <th>Mensagem</th>
+            <th>Data</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td colspan="3">Carregando avisos...</td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+
+    <!-- PROPINAS -->
+    <section id="propinas" style="display:none;">
+      <h2>💰 Propinas</h2>
+      <table id="propinasTable">
+        <thead>
+          <tr>
+            <th>Mês</th>
+            <th>Valor</th>
+            <th>Data de Pagamento</th>
+            <th>Status</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr><td colspan="4">Carregando propinas...</td></tr>
+        </tbody>
+      </table>
+    </section>
+
+  </main>
+</div>
+
+<script src="../js/encarregado.js"></script>
+</body>
+</html>
